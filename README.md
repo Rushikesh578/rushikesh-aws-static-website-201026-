@@ -11,3 +11,4 @@ I configured website hosting settings, uploaded website files, managed public ac
 I also explored common website hosting issues such as **403 Access Denied** and **404 Not Found** by checking bucket policies, Block Public Access settings, and index document configurations.
 
 This project helped me gain practical knowledge of Amazon S3, object storage, website hosting, access permissions, and basic AWS troubleshooting.
+http://rushikesh-aws-static-website-201026.s3-website-ap-southeast-2.amazonaws.com
